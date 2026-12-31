@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Intraoperative microelectrode recordings in human substantia nigra and globus pallidus during a social ultimatum game",
-  "description": "Intraoperative single-unit microelectrode recordings from the human substantia nigra and globus pallidus in neurosurgical patients undergoing DBS surgery while playing a social ultimatum game. The dataset includes wideband microelectrode and macro-contact recordings from 24 participants (67 runs, about 5.2 hours), converted to BIDS in BrainVision format with task synchronisation events. It supports investigation of how midbrain and basal ganglia neurons encode social learning signals.",
-  "methods_description": "Alpha Omega wideband RAW streams (microelectrode tip and macro contact, 44 kHz) were recorded intraoperatively during a social exchange game. Int16 counts were scaled to microvolts and written as BrainVision float32 files. TTL digital-input edges were converted to events.tsv. Side, track and depth for each run were derived from Alpha Omega file names.",
+  "description": "Intraoperative wideband microelectrode and macro-contact recordings from the human substantia nigra and globus pallidus, collected from neurosurgical patients during DBS surgery while they played a social ultimatum (exchange) game. The dataset supports analyses of how single neurons encode social learning signals. It includes 44 kHz BrainVision recordings, task synchronization events, and electrode and session metadata for 24 participants.",
+  "methods_description": "Alpha Omega microelectrode recordings were acquired intraoperatively along DBS trajectories at 44 kHz, from the microelectrode tip and the macro contact of the same lead. Raw int16 streams were scaled to microvolts and written as BrainVision float32 files. TTL digital-input edges marking task synchronization were exported to events.tsv.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -83,7 +83,7 @@
     "ieeg"
   ],
   "sizes": [
-    "12.80 GB (217 files)"
+    "13.12 GB (219 files)"
   ],
   "formats": [
     ".csv",
@@ -96,8 +96,7 @@
     ".txt",
     ".vhdr",
     ".vmrk",
-    ".xlsx",
-    ".yml"
+    ".xlsx"
   ],
-  "source_hash": "3f45da2be8f68e5f0551ab95b60c0f3c9590d0e34af6b46ed2131094064c1363"
+  "source_hash": "5936f5085d78028ad906d281995a799b508fa7d60b747ab921f1b558e07f4c1e"
 }
